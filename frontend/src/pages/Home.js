@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState , useCallback} from 'react';
 import { useNavigate } from 'react-router-dom';
 import { handleError, handleSuccess } from '../utils';
 import { ToastContainer } from 'react-toastify';
@@ -45,7 +45,7 @@ function Home(){
         }, 1000);
     }
 
-    const fetchExpenses = async () => {
+    const fetchExpenses = useCallback(async () => {
         try{
     
             const url = "http://localhost:8080/expenses";
@@ -65,7 +65,7 @@ function Home(){
         }catch(err){
             handleError(err);
         }
-    }
+    },[]);
 
     const addExpenses = async (data) => {
         try{
