@@ -65,7 +65,7 @@ function Home(){
         }catch(err){
             handleError(err);
         }
-    },[]);
+    },[navigate]);
 
     const addExpenses = async (data) => {
         try{
