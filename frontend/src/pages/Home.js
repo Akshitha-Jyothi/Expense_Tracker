@@ -95,7 +95,7 @@ function Home(){
   useEffect(() => {
     // if(loggedInUser)      //optional , but good practice
       fetchExpenses();
-  },[]);
+  },[fetchExpenses]);
 
   const handleDeleteExpense = async (expenseId) => {
          try{

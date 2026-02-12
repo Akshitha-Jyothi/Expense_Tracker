@@ -1,6 +1,6 @@
 import React , {useState} from "react";
 import {ToastContainer} from 'react-toastify';
-import { Link, Navigate, useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { handleError, handleSuccess } from "../utils";
 function Signup() {
      const [signupInfo, setsignupInfo] = useState({
